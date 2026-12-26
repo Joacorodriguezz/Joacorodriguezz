@@ -11,7 +11,7 @@ Me interesan los productos que resuelven un problema real: web, APIs y sistemas 
 - **[MiClub](https://github.com/Joacorodriguezz/MiClub)**: SaaS de gestión de socios y cobranza de cuotas para clubes, con Mercado Pago y arquitectura multi-tenant. Trabajo práctico integrador de Ingeniería de Software en la Nube (UTN FRLP 2026).
 - **[Fisture](https://github.com/Joacorodriguezz/Fisture)** ([sitio](https://fisture.com)): agrega los partidos de tu equipo a Google Calendar u Outlook. Astro, React y Cloudflare Workers, con tests unitarios, e2e y de accesibilidad.
 - **[Dra. Edith Noriega](https://github.com/Joacorodriguezz/Dra.-Edith-Noriega)** ([sitio](https://dra-edith-noriega.vercel.app)): sitio para una odontóloga en La Plata y Quilmes, con SEO técnico y contacto por WhatsApp.
-- **[Maxwell Landing Page](https://github.com/Joacorodriguezz/Maxwell-LandingPage)**: landing institucional en React, Vite y Tailwind.
+- **[Maxwell S.A.](https://github.com/Joacorodriguezz/Maxwell-SA)** ([sitio](https://maxwellsa.com.ar)): sitio institucional con panel de administración, formulario protegido y despliegue en Cloudflare Workers.
 
 ## Stack
 
